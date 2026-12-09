@@ -1,0 +1,63 @@
+{
+  "format": "overlay-template-library-entry",
+  "version": 1,
+  "kind": "video-template",
+  "id": "paper-page-workflow",
+  "entryVersion": "1.0.0",
+  "name": "页面式动效工作流示例",
+  "description": "纸感页面动效：六格成片展映与流程交接编排",
+  "videoType": "talking-packaging",
+  "duration": 119.533333,
+  "tags": [
+    "口播"
+  ],
+  "createdAt": "2026-12-09T16:06:06",
+  "template": {
+    "id": "c90e9d81-5e51-42ca-89b0-40c0e1a37ebe",
+    "format": "overlay-video-template",
+    "version": 1,
+    "revision": 1,
+    "file": "template.json",
+    "sha256": "4271288d36bdd95a744c04257c68d63f62c3752cb09a6ba1ca630c10ed8afffb",
+    "bytes": 73240
+  },
+  "cover": {
+    "file": "cover.jpg",
+    "sha256": "d69813d463b18ece9f90ac08b2b0bb5051bd4e1b73f2b474bac03b3a373a7116",
+    "bytes": 59642
+  },
+  "preview": {
+    "file": "preview.mp4",
+    "sha256": "691ae2fc5a40d26ef4feb7682a8f7c4d047ef3b838ceada35e103a18bd303e17",
+    "bytes": 3364572
+  },
+  "runtimeAssets": [
+    "/library/paperpromo/bridge.svg",
+    "/library/paperpromo/generated.mp4",
+    "/library/paperpromo/poster-1.svg",
+    "/library/paperpromo/poster-2.svg",
+    "/library/paperpromo/poster-3.svg",
+    "/library/paperpromo/poster-4.svg",
+    "/library/paperpromo/poster-5.svg",
+    "/library/paperpromo/poster-6.svg",
+    "/library/paperpromo/ppt-console.svg",
+    "/library/paperpromo/ppt-green.svg",
+    "/library/paperpromo/ppt-paper.svg",
+    "/library/paperpromo/ppt-poster.svg",
+    "/library/paperpromo/ppt-showcase.svg",
+    "/library/paperpromo/ppt-velocity.svg",
+    "/library/paperpromo/rec1.mp4",
+    "/library/paperpromo/rec2.mp4",
+    "/library/paperpromo/rec3.mp4",
+    "/library/paperpromo/rec4.mp4",
+    "/library/paperpromo/screen1.svg",
+    "/library/paperpromo/screen2.svg",
+    "/library/paperpromo/work-1.mp4",
+    "/library/paperpromo/work-2.mp4",
+    "/library/paperpromo/work-3.mp4",
+    "/library/paperpromo/work-4.mp4",
+    "/library/paperpromo/work-5.mp4",
+    "/library/paperpromo/work-6.mp4"
+  ],
+  "media": []
+}

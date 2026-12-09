@@ -1,0 +1,39 @@
+{
+  "format": "overlay-template-library-entry",
+  "version": 1,
+  "kind": "video-template",
+  "id": "two-answer-compare",
+  "entryVersion": "1.0.0",
+  "name": "同题方案比较示例",
+  "description": "双方案同屏对照：A/B 比较与结论收束动效",
+  "videoType": "talking-packaging",
+  "duration": 134.7,
+  "tags": [
+    "口播"
+  ],
+  "createdAt": "2026-12-09T16:06:06",
+  "template": {
+    "id": "ea6dd260-ac10-46b9-a600-764ad2dedca6",
+    "format": "overlay-video-template",
+    "version": 1,
+    "revision": 1,
+    "file": "template.json",
+    "sha256": "e9de31e697d5e76a753c1c8c3694fbabca3567a91a2bb8163e39af5516c99203",
+    "bytes": 38614
+  },
+  "cover": {
+    "file": "cover.jpg",
+    "sha256": "91a1aba42ead209aa44f06d8ebc78b2d785cc8ef518e1509a47d62a4c16e4e8a",
+    "bytes": 59017
+  },
+  "preview": {
+    "file": "preview.mp4",
+    "sha256": "50c0039741146c8310223237a64874b6d573f8f3279526e541163d891c8758ce",
+    "bytes": 3501148
+  },
+  "runtimeAssets": [
+    "/library/canton/compare-a.mp4",
+    "/library/canton/compare-b.mp4"
+  ],
+  "media": []
+}

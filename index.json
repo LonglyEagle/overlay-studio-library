@@ -1,7 +1,7 @@
 {
   "format": "overlay-template-library",
   "version": 1,
-  "generatedAt": "2026-12-09T14:53:17",
+  "generatedAt": "2026-12-09T16:06:07",
   "entries": [
     {
       "id": "ai-vendor-questions",
@@ -76,6 +76,24 @@
       "sampleVideo": null
     },
     {
+      "id": "paper-page-workflow",
+      "entryVersion": "1.0.0",
+      "kind": "video-template",
+      "name": "页面式动效工作流示例",
+      "description": "纸感页面动效：六格成片展映与流程交接编排",
+      "videoType": "talking-packaging",
+      "duration": 119.533333,
+      "tags": [
+        "口播"
+      ],
+      "entry": "entries/paper-page-workflow/1.0.0/entry.json",
+      "entrySha256": "78d9cf9b4fa8ec19b0fe2f71d03b9eaa0e65b02b28418b5089836e84a6d33c83",
+      "cover": "entries/paper-page-workflow/1.0.0/cover.jpg",
+      "preview": "entries/paper-page-workflow/1.0.0/preview.mp4",
+      "mediaBytes": 0,
+      "sampleVideo": null
+    },
+    {
       "id": "paper-workflow",
       "entryVersion": "1.0.0",
       "kind": "ppt-reference",
@@ -91,6 +109,42 @@
       "cover": null,
       "preview": null,
       "mediaBytes": 14468565,
+      "sampleVideo": null
+    },
+    {
+      "id": "team-teacher-explain",
+      "entryVersion": "1.0.0",
+      "kind": "video-template",
+      "name": "团队协作入门示例",
+      "description": "多页语义讲解：人物剪影+卡片+分屏动效编排",
+      "videoType": "talking-packaging",
+      "duration": 83.310667,
+      "tags": [
+        "口播"
+      ],
+      "entry": "entries/team-teacher-explain/1.0.0/entry.json",
+      "entrySha256": "6e7c5a25b75df408960317e0838b5ca5fc742d4e19ae9e88c34c48f2414b6104",
+      "cover": "entries/team-teacher-explain/1.0.0/cover.jpg",
+      "preview": "entries/team-teacher-explain/1.0.0/preview.mp4",
+      "mediaBytes": 0,
+      "sampleVideo": null
+    },
+    {
+      "id": "two-answer-compare",
+      "entryVersion": "1.0.0",
+      "kind": "video-template",
+      "name": "同题方案比较示例",
+      "description": "双方案同屏对照：A/B 比较与结论收束动效",
+      "videoType": "talking-packaging",
+      "duration": 134.7,
+      "tags": [
+        "口播"
+      ],
+      "entry": "entries/two-answer-compare/1.0.0/entry.json",
+      "entrySha256": "b9537025af8f9b6d0e896839c280c98a61d176d014ee15b54e7286d7eea068c5",
+      "cover": "entries/two-answer-compare/1.0.0/cover.jpg",
+      "preview": "entries/two-answer-compare/1.0.0/preview.mp4",
+      "mediaBytes": 0,
       "sampleVideo": null
     }
   ]

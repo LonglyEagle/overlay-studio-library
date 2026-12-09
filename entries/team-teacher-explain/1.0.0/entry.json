@@ -1,0 +1,43 @@
+{
+  "format": "overlay-template-library-entry",
+  "version": 1,
+  "kind": "video-template",
+  "id": "team-teacher-explain",
+  "entryVersion": "1.0.0",
+  "name": "团队协作入门示例",
+  "description": "多页语义讲解：人物剪影+卡片+分屏动效编排",
+  "videoType": "talking-packaging",
+  "duration": 83.310667,
+  "tags": [
+    "口播"
+  ],
+  "createdAt": "2026-12-09T16:06:06",
+  "template": {
+    "id": "28999d71-fc9a-4b1d-8cea-65d10cd13009",
+    "format": "overlay-video-template",
+    "version": 1,
+    "revision": 1,
+    "file": "template.json",
+    "sha256": "cedd95ca015252896796703e654f0fdd9a8de9ae53fe35f757112be240c7c84a",
+    "bytes": 28722
+  },
+  "cover": {
+    "file": "cover.jpg",
+    "sha256": "f620a330c3e495812f0cb5b73ac8a51d0cb5af9d08f4df615c1b60b335c72935",
+    "bytes": 62784
+  },
+  "preview": {
+    "file": "preview.mp4",
+    "sha256": "647df7dc094cf4f07e6dcab92e0e937b0575410661cd7aba0047d01511a9c440",
+    "bytes": 1624829
+  },
+  "runtimeAssets": [
+    "/library/teamteacher/instructor-arm.svg",
+    "/library/teamteacher/instructor-body.svg",
+    "/library/teamteacher/instructor-head.svg",
+    "/library/teamteacher/logo.svg",
+    "/library/teamteacher/screen6.svg",
+    "/library/teamteacher/screen7.svg"
+  ],
+  "media": []
+}
