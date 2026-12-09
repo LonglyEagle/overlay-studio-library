@@ -1,0 +1,97 @@
+{
+  "format": "overlay-template-library",
+  "version": 1,
+  "generatedAt": "2026-12-09T14:53:17",
+  "entries": [
+    {
+      "id": "ai-vendor-questions",
+      "entryVersion": "1.0.0",
+      "kind": "ppt-reference",
+      "name": "供应商五问参考模板",
+      "description": "",
+      "videoType": "ppt-reference",
+      "duration": null,
+      "tags": [
+        "PPT"
+      ],
+      "entry": "entries/ai-vendor-questions/1.0.0/entry.json",
+      "entrySha256": "db7c519223e483459dea5f65ad7dfee083eb46fd07ae919618a19da2a2bc820a",
+      "cover": null,
+      "preview": null,
+      "mediaBytes": 7670178,
+      "sampleVideo": null
+    },
+    {
+      "id": "emerald-tutorial",
+      "entryVersion": "1.0.0",
+      "kind": "ppt-reference",
+      "name": "翠绿教程参考模板",
+      "description": "",
+      "videoType": "ppt-reference",
+      "duration": null,
+      "tags": [
+        "PPT"
+      ],
+      "entry": "entries/emerald-tutorial/1.0.0/entry.json",
+      "entrySha256": "9506264086186ce7e409703a529bc0df093b84b9f1a101a8c98cbf15bc086f43",
+      "cover": null,
+      "preview": null,
+      "mediaBytes": 13897579,
+      "sampleVideo": null
+    },
+    {
+      "id": "inquiry-handoff",
+      "entryVersion": "1.0.0",
+      "kind": "ppt-reference",
+      "name": "客户交接参考模板",
+      "description": "",
+      "videoType": "ppt-reference",
+      "duration": null,
+      "tags": [
+        "PPT"
+      ],
+      "entry": "entries/inquiry-handoff/1.0.0/entry.json",
+      "entrySha256": "53a8e7cc15c131ab5c93f8de72d3418ee8d5841931b4fb2f3111b810d03d91db",
+      "cover": null,
+      "preview": null,
+      "mediaBytes": 14020840,
+      "sampleVideo": null
+    },
+    {
+      "id": "mint-story",
+      "entryVersion": "1.0.0",
+      "kind": "ppt-reference",
+      "name": "薄荷叙事参考模板",
+      "description": "",
+      "videoType": "ppt-reference",
+      "duration": null,
+      "tags": [
+        "PPT"
+      ],
+      "entry": "entries/mint-story/1.0.0/entry.json",
+      "entrySha256": "1d9849c764e8fb4ae3d9f749ca22746efb76502a5c5e1d1840e44281624b9a13",
+      "cover": null,
+      "preview": null,
+      "mediaBytes": 8339100,
+      "sampleVideo": null
+    },
+    {
+      "id": "paper-workflow",
+      "entryVersion": "1.0.0",
+      "kind": "ppt-reference",
+      "name": "论文流程参考模板",
+      "description": "",
+      "videoType": "ppt-reference",
+      "duration": null,
+      "tags": [
+        "PPT"
+      ],
+      "entry": "entries/paper-workflow/1.0.0/entry.json",
+      "entrySha256": "b2e23bb00e792e01c866e7c68db92b61d48ee959595625cae35c79479c664c15",
+      "cover": null,
+      "preview": null,
+      "mediaBytes": 14468565,
+      "sampleVideo": null
+    }
+  ]
+}

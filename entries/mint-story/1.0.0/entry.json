@@ -1,0 +1,292 @@
+{
+  "format": "overlay-template-library-entry",
+  "version": 1,
+  "kind": "ppt-reference",
+  "id": "mint-story",
+  "entryVersion": "1.0.0",
+  "name": "薄荷叙事参考模板",
+  "description": "",
+  "videoType": "ppt-reference",
+  "duration": null,
+  "tags": [
+    "PPT"
+  ],
+  "createdAt": "2026-12-08T20:06:21",
+  "template": {
+    "id": "mint-story-v1",
+    "format": "overlay-ppt-reference-template",
+    "version": 1,
+    "file": "template.json",
+    "sha256": "652b1445a7dce9542d82d7fb429e5d6b83a54cc6ece255f7021f64ec052cda0b",
+    "bytes": 7048
+  },
+  "cover": null,
+  "preview": null,
+  "runtimeAssets": [],
+  "media": [
+    {
+      "uuid": "7c0e4dab-b829-5427-99af-b6d6725eb44b",
+      "ref": "/library/entries/mint-story/1.0.0/media/7c0e4dab-b829-5427-99af-b6d6725eb44b.jpg",
+      "file": "media/7c0e4dab-b829-5427-99af-b6d6725eb44b.jpg",
+      "sha256": "886d5a4fdfdde0803a03c8d3b52813e4ede647db17fea88912182109a521fce6",
+      "bytes": 60761,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "cover-7c0e4dab.jpg",
+      "role": "cover"
+    },
+    {
+      "uuid": "3001aba1-7060-544f-86d1-6c3f8725e54e",
+      "ref": "/library/entries/mint-story/1.0.0/media/3001aba1-7060-544f-86d1-6c3f8725e54e.mp4",
+      "file": "media/3001aba1-7060-544f-86d1-6c3f8725e54e.mp4",
+      "sha256": "94f69d321981bd5144df736fb872affc6e0a2247dfc19b437850494d19f670a1",
+      "bytes": 5899342,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "preview-3001aba1.mp4",
+      "role": "preview"
+    },
+    {
+      "uuid": "bb99a8f2-1add-5a9d-a113-ee7ea0a934d4",
+      "ref": "/library/entries/mint-story/1.0.0/media/bb99a8f2-1add-5a9d-a113-ee7ea0a934d4.mp4",
+      "file": "media/bb99a8f2-1add-5a9d-a113-ee7ea0a934d4.mp4",
+      "sha256": "3145a355a29f126e26ed37124e050300963691e7868e210b27e28fbc8a55e821",
+      "bytes": 97074,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-bb99a8f2.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "eedddacf-8b92-510d-b027-5dbba49b93f8",
+      "ref": "/library/entries/mint-story/1.0.0/media/eedddacf-8b92-510d-b027-5dbba49b93f8.jpg",
+      "file": "media/eedddacf-8b92-510d-b027-5dbba49b93f8.jpg",
+      "sha256": "886d5a4fdfdde0803a03c8d3b52813e4ede647db17fea88912182109a521fce6",
+      "bytes": 60761,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-eedddacf.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "d34812ce-194f-5edb-8120-64b8331f39c1",
+      "ref": "/library/entries/mint-story/1.0.0/media/d34812ce-194f-5edb-8120-64b8331f39c1.mp4",
+      "file": "media/d34812ce-194f-5edb-8120-64b8331f39c1.mp4",
+      "sha256": "6ea5404f944ea2360f9f831946523260e3aa7091c2993d96b1aee9a90ba6ea37",
+      "bytes": 122896,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-d34812ce.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "09d05432-4dcb-5951-9221-772b036c5cfb",
+      "ref": "/library/entries/mint-story/1.0.0/media/09d05432-4dcb-5951-9221-772b036c5cfb.jpg",
+      "file": "media/09d05432-4dcb-5951-9221-772b036c5cfb.jpg",
+      "sha256": "57f2f9ee958b870b5fd69e550c18b855f8c50ed22e4313e81f312c8ef49e70f4",
+      "bytes": 75985,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-09d05432.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "01be1fb4-2f5f-5f45-b09a-655d966776f0",
+      "ref": "/library/entries/mint-story/1.0.0/media/01be1fb4-2f5f-5f45-b09a-655d966776f0.mp4",
+      "file": "media/01be1fb4-2f5f-5f45-b09a-655d966776f0.mp4",
+      "sha256": "3af8083e47dff81d32e882d61d42e2e626735fd79061120458bfed190f5413b9",
+      "bytes": 137842,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-01be1fb4.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "fad56417-f0e2-5394-b492-1bf715a93c02",
+      "ref": "/library/entries/mint-story/1.0.0/media/fad56417-f0e2-5394-b492-1bf715a93c02.jpg",
+      "file": "media/fad56417-f0e2-5394-b492-1bf715a93c02.jpg",
+      "sha256": "abc11f90038f885d8a9e351453221cb890e7ea44d4a9dafa2165e4d77c688de9",
+      "bytes": 83797,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-fad56417.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "0faf6c72-1363-5100-ba0f-4245ded946e3",
+      "ref": "/library/entries/mint-story/1.0.0/media/0faf6c72-1363-5100-ba0f-4245ded946e3.mp4",
+      "file": "media/0faf6c72-1363-5100-ba0f-4245ded946e3.mp4",
+      "sha256": "0286367afef2ace47e38ee5c12d1dcd0d5e65e2b302b2f0ea38dbfc9ade4ed0c",
+      "bytes": 115646,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-0faf6c72.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "da96b5b5-00fc-5c38-90a4-f1ee854f52fb",
+      "ref": "/library/entries/mint-story/1.0.0/media/da96b5b5-00fc-5c38-90a4-f1ee854f52fb.jpg",
+      "file": "media/da96b5b5-00fc-5c38-90a4-f1ee854f52fb.jpg",
+      "sha256": "56550f334d35c9601931bddac3e6e95aefe0c76f6841e877394161e79c55ed8e",
+      "bytes": 79306,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-da96b5b5.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "7f66fd72-8dd4-5151-af36-3ef73942f6f5",
+      "ref": "/library/entries/mint-story/1.0.0/media/7f66fd72-8dd4-5151-af36-3ef73942f6f5.mp4",
+      "file": "media/7f66fd72-8dd4-5151-af36-3ef73942f6f5.mp4",
+      "sha256": "74ddb903d9630ba3960fc6f1959eecbd53a4087014418af93d7f1dc858789c58",
+      "bytes": 112533,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-7f66fd72.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "a4ffd5c7-186d-5be8-a0e5-1987b42c26c1",
+      "ref": "/library/entries/mint-story/1.0.0/media/a4ffd5c7-186d-5be8-a0e5-1987b42c26c1.jpg",
+      "file": "media/a4ffd5c7-186d-5be8-a0e5-1987b42c26c1.jpg",
+      "sha256": "779d955d7a23e4c73961f18f1edb16b1db04fbf23212a86cc4ce0ef6f3d49fe4",
+      "bytes": 73246,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-a4ffd5c7.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "1bc2c7d3-f95d-51cf-a40c-de9157c1168e",
+      "ref": "/library/entries/mint-story/1.0.0/media/1bc2c7d3-f95d-51cf-a40c-de9157c1168e.mp4",
+      "file": "media/1bc2c7d3-f95d-51cf-a40c-de9157c1168e.mp4",
+      "sha256": "e3b94f0477fcbb28136319d066b24530f0bcfb8241a96d91d0fd189b54c26cfc",
+      "bytes": 137471,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-1bc2c7d3.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "f4a7a8da-004e-50ec-aad7-7ef4e161b48c",
+      "ref": "/library/entries/mint-story/1.0.0/media/f4a7a8da-004e-50ec-aad7-7ef4e161b48c.jpg",
+      "file": "media/f4a7a8da-004e-50ec-aad7-7ef4e161b48c.jpg",
+      "sha256": "762c58db089764b828021a024f92d1c0329c3cf1ffe3c09af6d4fbfb834a28c4",
+      "bytes": 80932,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-f4a7a8da.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "d976b327-5da9-5a6d-9cf0-acad403be1c9",
+      "ref": "/library/entries/mint-story/1.0.0/media/d976b327-5da9-5a6d-9cf0-acad403be1c9.mp4",
+      "file": "media/d976b327-5da9-5a6d-9cf0-acad403be1c9.mp4",
+      "sha256": "ec5439b886d49d40250012ee3e93c43b359cb1940ca44be4355f8d4bc2d8fd2e",
+      "bytes": 162630,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-d976b327.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "d467ebca-3efe-5228-a276-85e2cb46b69b",
+      "ref": "/library/entries/mint-story/1.0.0/media/d467ebca-3efe-5228-a276-85e2cb46b69b.jpg",
+      "file": "media/d467ebca-3efe-5228-a276-85e2cb46b69b.jpg",
+      "sha256": "a947e97dfb79a5f022e39f978322a7b32ed1f8d61792ce1502fe66d70aa30b86",
+      "bytes": 92569,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-d467ebca.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "4b2b6106-7cda-5b50-9ae3-10362d233611",
+      "ref": "/library/entries/mint-story/1.0.0/media/4b2b6106-7cda-5b50-9ae3-10362d233611.mp4",
+      "file": "media/4b2b6106-7cda-5b50-9ae3-10362d233611.mp4",
+      "sha256": "a9ceefd1dfc6febf3436bf82043528a60097e4b7e0507fa36adafc1e92dee652",
+      "bytes": 175530,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-4b2b6106.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "0410bf61-d399-5f5c-90df-26d8f0bdfd0e",
+      "ref": "/library/entries/mint-story/1.0.0/media/0410bf61-d399-5f5c-90df-26d8f0bdfd0e.jpg",
+      "file": "media/0410bf61-d399-5f5c-90df-26d8f0bdfd0e.jpg",
+      "sha256": "918ce07a58710c65cc26180d324cd8bd4e318e80ed11d5f04b50975c2a1fd953",
+      "bytes": 85135,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-0410bf61.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "ae754ed0-68c9-5874-bc55-b3e473b9ca5a",
+      "ref": "/library/entries/mint-story/1.0.0/media/ae754ed0-68c9-5874-bc55-b3e473b9ca5a.mp4",
+      "file": "media/ae754ed0-68c9-5874-bc55-b3e473b9ca5a.mp4",
+      "sha256": "5bb4600c1ceb4ca24d80579a9c8f9884ebc8444f68c09028e14bb88f100a080b",
+      "bytes": 141702,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-ae754ed0.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "a65fbb01-0952-57ec-9372-8ee51a4e61db",
+      "ref": "/library/entries/mint-story/1.0.0/media/a65fbb01-0952-57ec-9372-8ee51a4e61db.jpg",
+      "file": "media/a65fbb01-0952-57ec-9372-8ee51a4e61db.jpg",
+      "sha256": "25ba52ce44c4b19661d9f290981c1c39d2a0379fd5e030cabf1fd97c234d444d",
+      "bytes": 74964,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-a65fbb01.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "beb504b5-1896-53f8-9d02-8ae6b57d9965",
+      "ref": "/library/entries/mint-story/1.0.0/media/beb504b5-1896-53f8-9d02-8ae6b57d9965.mp4",
+      "file": "media/beb504b5-1896-53f8-9d02-8ae6b57d9965.mp4",
+      "sha256": "a762f43e9c23d1f29ed04a54e36d8339cf4e3f192804a975a6ecb2c44bf52cc1",
+      "bytes": 128348,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-beb504b5.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "22e9b528-cb85-5444-a8ca-8f31c52baac3",
+      "ref": "/library/entries/mint-story/1.0.0/media/22e9b528-cb85-5444-a8ca-8f31c52baac3.jpg",
+      "file": "media/22e9b528-cb85-5444-a8ca-8f31c52baac3.jpg",
+      "sha256": "f58d258106f88e2c6f96146e51a8a06ae0488a79ff4b12dc35de933a9c02b578",
+      "bytes": 77367,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-22e9b528.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "7601908c-65e6-5e0b-9e42-25ded7c47323",
+      "ref": "/library/entries/mint-story/1.0.0/media/7601908c-65e6-5e0b-9e42-25ded7c47323.mp4",
+      "file": "media/7601908c-65e6-5e0b-9e42-25ded7c47323.mp4",
+      "sha256": "612c6f1a48c2a83f84d76239c02bba35c78ee0270085444c02a8a008f7ed1a23",
+      "bytes": 183262,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-7601908c.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "9979ea3f-0ba5-54b0-b278-edb9913c05fc",
+      "ref": "/library/entries/mint-story/1.0.0/media/9979ea3f-0ba5-54b0-b278-edb9913c05fc.jpg",
+      "file": "media/9979ea3f-0ba5-54b0-b278-edb9913c05fc.jpg",
+      "sha256": "aeba46bd464c8c71dba100c21e7492e6792b77a48b5a6fd25e1d5200f84442c1",
+      "bytes": 80001,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-9979ea3f.jpg",
+      "role": "scene-poster"
+    }
+  ]
+}

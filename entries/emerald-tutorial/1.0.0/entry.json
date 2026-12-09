@@ -1,0 +1,270 @@
+{
+  "format": "overlay-template-library-entry",
+  "version": 1,
+  "kind": "ppt-reference",
+  "id": "emerald-tutorial",
+  "entryVersion": "1.0.0",
+  "name": "翠绿教程参考模板",
+  "description": "",
+  "videoType": "ppt-reference",
+  "duration": null,
+  "tags": [
+    "PPT"
+  ],
+  "createdAt": "2026-12-08T20:06:21",
+  "template": {
+    "id": "emerald-tutorial-v1",
+    "format": "overlay-ppt-reference-template",
+    "version": 1,
+    "file": "template.json",
+    "sha256": "1fa7d037cf3be1b87e1db8f6656d4940fbf9149d1f905de83efa8da1122789ef",
+    "bytes": 6603
+  },
+  "cover": null,
+  "preview": null,
+  "runtimeAssets": [],
+  "media": [
+    {
+      "uuid": "5bafd03c-71af-5a68-bc6b-04878f430df9",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/5bafd03c-71af-5a68-bc6b-04878f430df9.jpg",
+      "file": "media/5bafd03c-71af-5a68-bc6b-04878f430df9.jpg",
+      "sha256": "b5b0ee1b4010230774907baeda8d220052955b8beb915090df5080938ab90e15",
+      "bytes": 107856,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "cover-5bafd03c.jpg",
+      "role": "cover"
+    },
+    {
+      "uuid": "3c0bab7d-b4c7-5c2e-9518-761aa6e1baf3",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/3c0bab7d-b4c7-5c2e-9518-761aa6e1baf3.mp4",
+      "file": "media/3c0bab7d-b4c7-5c2e-9518-761aa6e1baf3.mp4",
+      "sha256": "daf64b2c539fd1331e1bf3fdd55aaf7b5ce437af4aae68515cea5d7abf0abcc4",
+      "bytes": 10861565,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "preview-3c0bab7d.mp4",
+      "role": "preview"
+    },
+    {
+      "uuid": "09e062ff-d19a-5b0a-a1ca-c6cfe2806ed3",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/09e062ff-d19a-5b0a-a1ca-c6cfe2806ed3.mp4",
+      "file": "media/09e062ff-d19a-5b0a-a1ca-c6cfe2806ed3.mp4",
+      "sha256": "b77292670d0c9102f4505570aa0af61c24cb3740414357ccf912daea4103679f",
+      "bytes": 513937,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-09e062ff.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "269e82ce-6bc4-5585-b047-94db737b31a1",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/269e82ce-6bc4-5585-b047-94db737b31a1.jpg",
+      "file": "media/269e82ce-6bc4-5585-b047-94db737b31a1.jpg",
+      "sha256": "b5b0ee1b4010230774907baeda8d220052955b8beb915090df5080938ab90e15",
+      "bytes": 107856,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-269e82ce.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "3e609957-1372-580c-9081-8ab0fab33672",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/3e609957-1372-580c-9081-8ab0fab33672.mp4",
+      "file": "media/3e609957-1372-580c-9081-8ab0fab33672.mp4",
+      "sha256": "00c09a4263d1ceb3e6b2f3f55c73fe8ffa94cda54ca9b9484480626ef4cb562d",
+      "bytes": 124847,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-3e609957.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "395b494a-d53f-54f2-946c-63333c683a6b",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/395b494a-d53f-54f2-946c-63333c683a6b.jpg",
+      "file": "media/395b494a-d53f-54f2-946c-63333c683a6b.jpg",
+      "sha256": "0eaa8e78616d946abe426b55249297a75146f954bcae22ec6d3bb313824081c1",
+      "bytes": 37724,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-395b494a.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "a4f8941f-b5cc-5701-86e3-24cb64727359",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/a4f8941f-b5cc-5701-86e3-24cb64727359.mp4",
+      "file": "media/a4f8941f-b5cc-5701-86e3-24cb64727359.mp4",
+      "sha256": "305e87aea21ffa545eca76240a57c4b77ed1478982c6ff48e02c1a9384c82b72",
+      "bytes": 242701,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-a4f8941f.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "476cc3d9-10cd-5c64-b906-540e7e589c9c",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/476cc3d9-10cd-5c64-b906-540e7e589c9c.jpg",
+      "file": "media/476cc3d9-10cd-5c64-b906-540e7e589c9c.jpg",
+      "sha256": "c69b7964673bea4f2d94d5f4fcc404be6ecc578113b659704639a953a369bcd4",
+      "bytes": 56315,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-476cc3d9.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "180d6b9a-5748-51eb-b25e-010c50ad7a20",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/180d6b9a-5748-51eb-b25e-010c50ad7a20.mp4",
+      "file": "media/180d6b9a-5748-51eb-b25e-010c50ad7a20.mp4",
+      "sha256": "df5fb06713dacfe4134b49612012daa77934a5006a32d4fd50a1b0407d4645fd",
+      "bytes": 131178,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-180d6b9a.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "27703f12-f8b1-5515-b809-8c1cf6175a12",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/27703f12-f8b1-5515-b809-8c1cf6175a12.jpg",
+      "file": "media/27703f12-f8b1-5515-b809-8c1cf6175a12.jpg",
+      "sha256": "77375d935737ce07c24fadb0aac2ed0c585bdbbb63067623f8e8829688ef09bb",
+      "bytes": 38490,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-27703f12.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "2b558cb3-bf9f-5f26-bd93-2c79a2f8d58c",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/2b558cb3-bf9f-5f26-bd93-2c79a2f8d58c.mp4",
+      "file": "media/2b558cb3-bf9f-5f26-bd93-2c79a2f8d58c.mp4",
+      "sha256": "7d35e9ac6e7d01b728241dbf3cee5ed4110eac75e0a19fcf68ea0e8899536218",
+      "bytes": 226425,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-2b558cb3.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "30be8cbf-2a6e-5756-8104-d118cb820a6f",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/30be8cbf-2a6e-5756-8104-d118cb820a6f.jpg",
+      "file": "media/30be8cbf-2a6e-5756-8104-d118cb820a6f.jpg",
+      "sha256": "8ba0ff93e02a6fa995f8ec975365582200b3dfc752b97a964126cf622ba53732",
+      "bytes": 47657,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-30be8cbf.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "67a32345-ce34-536e-8e57-16013904115c",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/67a32345-ce34-536e-8e57-16013904115c.mp4",
+      "file": "media/67a32345-ce34-536e-8e57-16013904115c.mp4",
+      "sha256": "6945589b8f104db845bb13dd9447481c11a62c3049b24883aedac27a5765c5ee",
+      "bytes": 242503,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-67a32345.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "daef48ed-2106-55ad-bc5b-3e44d30e62b3",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/daef48ed-2106-55ad-bc5b-3e44d30e62b3.jpg",
+      "file": "media/daef48ed-2106-55ad-bc5b-3e44d30e62b3.jpg",
+      "sha256": "e3777b8254aa6ca744a1a6d7361632affa7ba0df12e08f336f9710b3c890eef9",
+      "bytes": 47374,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-daef48ed.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "f7f91941-500b-57b2-ad1f-9e0e12c5b622",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/f7f91941-500b-57b2-ad1f-9e0e12c5b622.mp4",
+      "file": "media/f7f91941-500b-57b2-ad1f-9e0e12c5b622.mp4",
+      "sha256": "8d27fae94699b75d20ea2887bd1a64426ef87951b25d7a6f336fa6e8f346f280",
+      "bytes": 179403,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-f7f91941.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "675d7afc-ee46-55cb-9862-ec7f52bfa6c8",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/675d7afc-ee46-55cb-9862-ec7f52bfa6c8.jpg",
+      "file": "media/675d7afc-ee46-55cb-9862-ec7f52bfa6c8.jpg",
+      "sha256": "a3fc3f3a647b2b3c1cecbd343aca4b4919a5cef1fc682f1c05db0665552d0856",
+      "bytes": 52967,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-675d7afc.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "8619baf5-877e-52de-9e2c-3e7e513ea0ed",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/8619baf5-877e-52de-9e2c-3e7e513ea0ed.mp4",
+      "file": "media/8619baf5-877e-52de-9e2c-3e7e513ea0ed.mp4",
+      "sha256": "34b55e5c76a63d444d13e3c66a11107845fe5d9136d7fd22c79731285d112067",
+      "bytes": 199754,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-8619baf5.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "c89f1d31-b65b-50d4-97d8-3134c201234d",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/c89f1d31-b65b-50d4-97d8-3134c201234d.jpg",
+      "file": "media/c89f1d31-b65b-50d4-97d8-3134c201234d.jpg",
+      "sha256": "b1b168d45c5c784d7a463c048780ad0cc24f5249ef420ea35b6f18478d7b0943",
+      "bytes": 51997,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-c89f1d31.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "8b684251-830f-54a9-9dea-d1ded2f19386",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/8b684251-830f-54a9-9dea-d1ded2f19386.mp4",
+      "file": "media/8b684251-830f-54a9-9dea-d1ded2f19386.mp4",
+      "sha256": "3ef6e0d0e5c64026a0e1a556e903366c06d61a52177a3c22cf44cd91f09d5b8a",
+      "bytes": 365197,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-8b684251.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "5ec2ec36-b1bf-5caf-93b2-3b3819c67051",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/5ec2ec36-b1bf-5caf-93b2-3b3819c67051.jpg",
+      "file": "media/5ec2ec36-b1bf-5caf-93b2-3b3819c67051.jpg",
+      "sha256": "78fe89535acca0778b4b18df56be094d9803101c3821110d623bc3797c6d1676",
+      "bytes": 46749,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-5ec2ec36.jpg",
+      "role": "scene-poster"
+    },
+    {
+      "uuid": "fb6917d6-0579-5e64-9922-f9b8fc066676",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/fb6917d6-0579-5e64-9922-f9b8fc066676.mp4",
+      "file": "media/fb6917d6-0579-5e64-9922-f9b8fc066676.mp4",
+      "sha256": "2ff38032c182a505b516e1f23faae12c18133d8c5a13d0036ed5d5e77ddbcb36",
+      "bytes": 176148,
+      "mime": "video/mp4",
+      "type": "video",
+      "name": "scene-preview-fb6917d6.mp4",
+      "role": "scene-preview"
+    },
+    {
+      "uuid": "54f460bb-0dc0-5b73-b420-8d2fd735f25f",
+      "ref": "/library/entries/emerald-tutorial/1.0.0/media/54f460bb-0dc0-5b73-b420-8d2fd735f25f.jpg",
+      "file": "media/54f460bb-0dc0-5b73-b420-8d2fd735f25f.jpg",
+      "sha256": "268254433dc1681c128c25fd9b24031024c7b73e0a1e9428b1dfba09b56ac9a4",
+      "bytes": 38936,
+      "mime": "image/jpeg",
+      "type": "image",
+      "name": "scene-poster-54f460bb.jpg",
+      "role": "scene-poster"
+    }
+  ]
+}

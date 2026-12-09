@@ -1,0 +1,142 @@
+{
+  "format": "overlay-ppt-reference-template",
+  "version": 1,
+  "kind": "reference",
+  "id": "emerald-tutorial-v1",
+  "name": "翠绿教程参考模板",
+  "description": "",
+  "variants": 10,
+  "coverUrl": "/library/entries/emerald-tutorial/1.0.0/media/5bafd03c-71af-5a68-bc6b-04878f430df9.jpg",
+  "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/3c0bab7d-b4c7-5c2e-9518-761aa6e1baf3.mp4",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24
+  },
+  "palette": [
+    "#061F1A",
+    "#F7FBF8",
+    "#19C99D",
+    "#DBF3E7",
+    "#EBCF86"
+  ],
+  "scenes": [
+    {
+      "key": "emerald-01",
+      "start": 0,
+      "end": 3.125,
+      "name": "AI 自动剪辑",
+      "action": "原生可编辑页面 · hero；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/09e062ff-d19a-5b0a-a1ca-c6cfe2806ed3.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/269e82ce-6bc4-5585-b047-94db737b31a1.jpg"
+    },
+    {
+      "key": "emerald-02",
+      "start": 3.125,
+      "end": 6.25,
+      "name": "用 示例",
+      "action": "原生可编辑页面 · hero；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/3e609957-1372-580c-9081-8ab0fab33672.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/395b494a-d53f-54f2-946c-63333c683a6b.jpg"
+    },
+    {
+      "key": "emerald-03",
+      "start": 6.25,
+      "end": 11,
+      "name": "动手之前，先准备",
+      "action": "原生可编辑页面 · checklist；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/a4f8941f-b5cc-5701-86e3-24cb64727359.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/476cc3d9-10cd-5c64-b906-540e7e589c9c.jpg"
+    },
+    {
+      "key": "emerald-04",
+      "start": 11,
+      "end": 14,
+      "name": "不知道选哪个？",
+      "action": "原生可编辑页面 · hero；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/180d6b9a-5748-51eb-b25e-010c50ad7a20.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/27703f12-f8b1-5515-b809-8c1cf6175a12.jpg"
+    },
+    {
+      "key": "emerald-05",
+      "start": 14,
+      "end": 19.5,
+      "name": "实操 · 3 步搞定",
+      "action": "原生可编辑页面 · steps；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/2b558cb3-bf9f-5f26-bd93-2c79a2f8d58c.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/30be8cbf-2a6e-5756-8104-d118cb820a6f.jpg"
+    },
+    {
+      "key": "emerald-06",
+      "start": 19.5,
+      "end": 25.333333333333332,
+      "name": "上传视频，说出要求",
+      "action": "原生可编辑页面 · upload；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/67a32345-ce34-536e-8e57-16013904115c.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/daef48ed-2106-55ad-bc5b-3e44d30e62b3.jpg"
+    },
+    {
+      "key": "emerald-07",
+      "start": 25.333333333333332,
+      "end": 29,
+      "name": "发送指令之后",
+      "action": "原生可编辑页面 · prompt；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/f7f91941-500b-57b2-ad1f-9e0e12c5b622.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/675d7afc-ee46-55cb-9862-ec7f52bfa6c8.jpg"
+    },
+    {
+      "key": "emerald-08",
+      "start": 29,
+      "end": 34,
+      "name": "不用推倒重来",
+      "action": "原生可编辑页面 · steps；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/8619baf5-877e-52de-9e2c-3e7e513ea0ed.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/c89f1d31-b65b-50d4-97d8-3134c201234d.jpg"
+    },
+    {
+      "key": "emerald-09",
+      "start": 34,
+      "end": 44,
+      "name": "保存成 Skill",
+      "action": "原生可编辑页面 · result；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/8b684251-830f-54a9-9dea-d1ded2f19386.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/5ec2ec36-b1bf-5caf-93b2-3b3819c67051.jpg"
+    },
+    {
+      "key": "emerald-10",
+      "start": 44,
+      "end": 48.791666666666664,
+      "name": "评论区：工作流",
+      "action": "原生可编辑页面 · outro；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/emerald-tutorial/1.0.0/media/fb6917d6-0579-5e64-9922-f9b8fc066676.mp4",
+      "posterUrl": "/library/entries/emerald-tutorial/1.0.0/media/54f460bb-0dc0-5b73-b420-8d2fd735f25f.jpg"
+    }
+  ],
+  "rules": [
+    "页面按本次新文案语义重新选择，逐项出现时点绑定本次SRT，不复制原示例品牌、数字、台词和人物。",
+    "点击按此风格生成初稿会另存独立草稿，原视频、完整字幕、原声与素材库保留。",
+    "原生页面主标题、副标题、要点、出现秒数、数字、颜色、Logo及媒体槽可以编辑并保存恢复。",
+    "截图和录屏须对应文案，缺失时标记待补，不能把参考素材当真实新证据。",
+    "人物使用本条视频，并根据头肩位置重新取景；示例人物只用于本还原对照。",
+    "按语义自动编排是本机规则初稿，复杂新闻、品牌素材与操作过程仍需最终审看。"
+  ],
+  "limitations": "原样还原预览和可编辑模板均可用。一键适配根据当前文案选择页面，不保证未经审看便达到最终剪辑质量。",
+  "createdAt": "2026-11-26T07:33:48.141Z",
+  "canApply": true,
+  "application": {
+    "method": "native-reference-ppt",
+    "engine": "native-reference-ppt-v1",
+    "version": 1,
+    "family": "emerald",
+    "scope": "当前视频/SRT→语义分组→原生页面→cue驱动动作→独立草稿"
+  },
+  "pageModes": [
+    "hero",
+    "checklist",
+    "steps",
+    "upload",
+    "prompt",
+    "result",
+    "outro"
+  ]
+}

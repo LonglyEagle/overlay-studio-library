@@ -1,0 +1,254 @@
+{
+  "format": "overlay-ppt-reference-template",
+  "version": 1,
+  "kind": "reference",
+  "id": "paper-workflow-v1",
+  "name": "论文流程参考模板",
+  "description": "",
+  "variants": 21,
+  "coverUrl": "/library/entries/paper-workflow/1.0.0/media/5ae593a7-ef72-52d7-86d6-59ab494bcae1.jpg",
+  "previewUrl": "/library/entries/paper-workflow/1.0.0/media/0f822578-1688-5bbc-9eba-3ab131c645ef.mp4",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24
+  },
+  "palette": [
+    "#FAF6EA",
+    "#111416",
+    "#08CAA0",
+    "#FFD64A",
+    "#F47132",
+    "#4B79F1",
+    "#8B5CF6"
+  ],
+  "scenes": [
+    {
+      "key": "paper-01",
+      "start": 0,
+      "end": 1.75,
+      "name": "教你用 示例",
+      "action": "原生可编辑页面 · counter；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/63876171-9237-590d-98bb-a743da969e73.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/39523e7b-49dc-5293-87e0-d88f0040a1be.jpg"
+    },
+    {
+      "key": "paper-02",
+      "start": 1.75,
+      "end": 3.9166666666666665,
+      "name": "把视频制作跑成一个工作流",
+      "action": "原生可编辑页面 · compare；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/a90cae2e-d264-5767-a808-178b49b02ee4.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/20a2b885-5098-55ca-87a0-f83e5da20ede.jpg"
+    },
+    {
+      "key": "paper-03",
+      "start": 3.9166666666666665,
+      "end": 5.666666666666667,
+      "name": "装上 4 个 Skill",
+      "action": "原生可编辑页面 · grid；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/7082ef01-383a-5d5c-a164-4e70b63b3fa7.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/1fdc4d5b-e82c-5417-9685-b503acc67a9c.jpg"
+    },
+    {
+      "key": "paper-04",
+      "start": 5.666666666666667,
+      "end": 8.083333333333334,
+      "name": "从选题到成片",
+      "action": "原生可编辑页面 · flow；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/548c589d-aa1d-5e6a-9e5e-887451bd45d8.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/e6fd65ee-f4d8-5673-8d62-643795375599.jpg"
+    },
+    {
+      "key": "paper-05",
+      "start": 8.083333333333334,
+      "end": 10.333333333333334,
+      "name": "搭框架",
+      "action": "原生可编辑页面 · chapter；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/21710570-408f-5691-84bf-c8ff669722dd.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/30b3e827-6e89-571e-8258-e6faadbdeed7.jpg"
+    },
+    {
+      "key": "paper-06",
+      "start": 10.333333333333334,
+      "end": 13.291666666666666,
+      "name": "先给一个选题",
+      "action": "原生可编辑页面 · input；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/2bb7bd5e-e353-50bd-88a2-af6760782a00.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/653a3f5c-4638-5fdf-83b6-7845bae2a7c3.jpg"
+    },
+    {
+      "key": "paper-07",
+      "start": 13.291666666666666,
+      "end": 15.291666666666666,
+      "name": "拆成 6 个画面",
+      "action": "原生可编辑页面 · storyboard；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/b7156dc0-fefc-5f35-8672-226c3583cdad.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/9ca1b2be-1c9c-5b53-b1ec-dc2d2c3db196.jpg"
+    },
+    {
+      "key": "paper-08",
+      "start": 15.291666666666666,
+      "end": 17.333333333333332,
+      "name": "先立 3 层骨架",
+      "action": "原生可编辑页面 · tracks；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/4df52cd1-4332-537e-afa1-fa7ce3511c4f.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/fe2c565a-3a0c-5dab-8e2a-201de1f8733e.jpg"
+    },
+    {
+      "key": "paper-09",
+      "start": 17.333333333333332,
+      "end": 19.583333333333332,
+      "name": "出声音",
+      "action": "原生可编辑页面 · chapter；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/166e5212-f5dc-5fd1-bef1-27ac765d0d75.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/ae888d2b-0884-5a0f-b0c6-81ac1d018c8a.jpg"
+    },
+    {
+      "key": "paper-10",
+      "start": 19.583333333333332,
+      "end": 21.958333333333332,
+      "name": "文案变成 AI 配音",
+      "action": "原生可编辑页面 · voice；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/fcf5bf22-661d-5ae6-ac49-f42fe7a0322c.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/d43e74e7-af4d-5bd3-9863-38d22ee43b1e.jpg"
+    },
+    {
+      "key": "paper-11",
+      "start": 21.958333333333332,
+      "end": 24.083333333333332,
+      "name": "三个旋钮 全都能调",
+      "action": "原生可编辑页面 · controls；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/9ec835e4-9341-5e69-b78b-b8f6e7d56098.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/eefaaa53-fe68-52ae-b216-c78f356a9650.jpg"
+    },
+    {
+      "key": "paper-12",
+      "start": 24.083333333333332,
+      "end": 26.416666666666668,
+      "name": "做动画",
+      "action": "原生可编辑页面 · chapter；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/19ef9298-71ed-523f-8dd3-4aea841dad0a.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/b4ce09ec-5902-5cf3-ba60-9ef6279cabc5.jpg"
+    },
+    {
+      "key": "paper-13",
+      "start": 26.416666666666668,
+      "end": 28.791666666666668,
+      "name": "按分镜 往里放",
+      "action": "原生可编辑页面 · slots；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/7b19f49a-f66d-551c-8e83-a16b2a3fb4df.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/f255a5b7-1ce5-5a3b-9347-b7d3278e2826.jpg"
+    },
+    {
+      "key": "paper-14",
+      "start": 28.791666666666668,
+      "end": 30.291666666666668,
+      "name": "组合动态效果",
+      "action": "原生可编辑页面 · preview；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/68443ece-043a-568e-8735-de0fc9f9d889.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/f35f72a4-a9ac-5128-be61-b56512191911.jpg"
+    },
+    {
+      "key": "paper-15",
+      "start": 30.291666666666668,
+      "end": 32.25,
+      "name": "再完成渲染",
+      "action": "原生可编辑页面 · render；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/d61a30bb-5ddd-59f1-a32e-00dc0f825fa6.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/c8933298-2692-5b21-86a1-12e4c08995ae.jpg"
+    },
+    {
+      "key": "paper-16",
+      "start": 32.25,
+      "end": 34.375,
+      "name": "加字幕",
+      "action": "原生可编辑页面 · chapter；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/079982e8-c07d-501c-a894-ee67a4775bc6.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/cd5cc769-91d9-592f-8e51-df64376612ff.jpg"
+    },
+    {
+      "key": "paper-17",
+      "start": 34.375,
+      "end": 40.083333333333336,
+      "name": "字幕，自动安排好",
+      "action": "原生可编辑页面 · captions；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/136bc08d-e672-57d2-bac7-2702cc87747a.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/f67a7145-7682-5285-890d-87554c19b045.jpg"
+    },
+    {
+      "key": "paper-18",
+      "start": 40.083333333333336,
+      "end": 43.791666666666664,
+      "name": "示例 在中间编排",
+      "action": "原生可编辑页面 · hub；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/f1099c20-77fb-5d1e-823e-4d53fb4429ce.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/db06b770-ea6f-5ee8-8bc3-96e4fc44d654.jpg"
+    },
+    {
+      "key": "paper-19",
+      "start": 43.791666666666664,
+      "end": 45.916666666666664,
+      "name": "以后只换两样东西",
+      "action": "原生可编辑页面 · replace；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/c89c3973-3a73-5a46-8424-aaa428be7369.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/14a8b6bc-49ed-5e71-9ad3-b57129b10c17.jpg"
+    },
+    {
+      "key": "paper-20",
+      "start": 45.916666666666664,
+      "end": 47.708333333333336,
+      "name": "整套流程继续跑",
+      "action": "原生可编辑页面 · loop；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/26ad32d2-7324-5b29-8379-f4c81eb9da05.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/24c1aa2b-a673-50ac-b602-219dd2b32a81.jpg"
+    },
+    {
+      "key": "paper-21",
+      "start": 47.708333333333336,
+      "end": 48.791666666666664,
+      "name": "把重复的交给工作流",
+      "action": "原生可编辑页面 · outro；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/paper-workflow/1.0.0/media/04bf039e-956f-57ba-97e4-be0568d3253e.mp4",
+      "posterUrl": "/library/entries/paper-workflow/1.0.0/media/a5db5324-2d54-5146-bf0b-1a6f25a3ca47.jpg"
+    }
+  ],
+  "rules": [
+    "页面按本次新文案语义重新选择，逐项出现时点绑定本次SRT，不复制原示例品牌、数字、台词和人物。",
+    "点击按此风格生成初稿会另存独立草稿，原视频、完整字幕、原声与素材库保留。",
+    "原生页面主标题、副标题、要点、出现秒数、数字、颜色、Logo及媒体槽可以编辑并保存恢复。",
+    "截图和录屏须对应文案，缺失时标记待补，不能把参考素材当真实新证据。",
+    "人物使用本条视频，并根据头肩位置重新取景；示例人物只用于本还原对照。",
+    "按语义自动编排是本机规则初稿，复杂新闻、品牌素材与操作过程仍需最终审看。"
+  ],
+  "limitations": "原样还原预览和可编辑模板均可用。一键适配根据当前文案选择页面，不保证未经审看便达到最终剪辑质量。",
+  "createdAt": "2026-11-26T07:44:08.559Z",
+  "canApply": true,
+  "application": {
+    "method": "native-reference-ppt",
+    "engine": "native-reference-ppt-v1",
+    "version": 1,
+    "family": "paper",
+    "scope": "当前视频/SRT→语义分组→原生页面→cue驱动动作→独立草稿"
+  },
+  "pageModes": [
+    "counter",
+    "compare",
+    "grid",
+    "flow",
+    "chapter",
+    "input",
+    "storyboard",
+    "tracks",
+    "voice",
+    "controls",
+    "slots",
+    "preview",
+    "render",
+    "captions",
+    "hub",
+    "replace",
+    "loop",
+    "outro"
+  ]
+}

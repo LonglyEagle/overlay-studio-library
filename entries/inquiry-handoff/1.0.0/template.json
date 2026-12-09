@@ -1,0 +1,243 @@
+{
+  "format": "overlay-ppt-reference-template",
+  "version": 1,
+  "kind": "reference",
+  "id": "inquiry-customer-handoff",
+  "name": "客户交接参考模板",
+  "description": "",
+  "variants": 22,
+  "coverUrl": "/library/entries/inquiry-handoff/1.0.0/media/e1613008-5617-5fef-8836-20353cb29fb9.jpg",
+  "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/a19f5d43-9fac-5e2c-9605-eaaae46e8df8.jpg",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": [
+    "#F4F1E8",
+    "#173A32",
+    "#16826C",
+    "#BDE4CA",
+    "#E87951",
+    "#4268C7",
+    "#EBC46D",
+    "#FFFEFA"
+  ],
+  "scenes": [
+    {
+      "key": "hook",
+      "start": 0,
+      "end": 6.5,
+      "name": "询价后客户消失",
+      "action": "门店与客户连线，询价气泡出现后客户退远消失，AI装置换入",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/a35e5f5f-a047-519f-a580-28352392bd2a.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/a30c0432-0057-5848-b341-fd832c1cdf51.jpg"
+    },
+    {
+      "key": "half",
+      "start": 6.5,
+      "end": 9.6,
+      "name": "判断一半对错",
+      "action": "双色半圆翻转成对错各半的折面",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/bf0d2d4c-0042-5db9-ac0d-2487f775d183.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/a288e4bd-c5a6-5574-9924-951caa3528f6.jpg"
+    },
+    {
+      "key": "chat",
+      "start": 15.366,
+      "end": 29.366,
+      "name": "三句聊天断点",
+      "action": "手机消息逐句输入，订单转往别家，圈出第三句断点",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/7df52b4c-534d-545e-8d9c-c0334afcbb81.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/a19f5d43-9fac-5e2c-9605-eaaae46e8df8.jpg"
+    },
+    {
+      "key": "clock",
+      "start": 31.333,
+      "end": 37.766,
+      "name": "跨夜13小时等待",
+      "action": "时钟从21点跨至次日10点，13小时随原声出现",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/14481f23-8d00-586d-a5bf-a8d7d7e426d0.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/09e2d2a7-285f-5850-b9e3-b5f9ad4ec2f6.jpg"
+    },
+    {
+      "key": "needs",
+      "start": 37.766,
+      "end": 44.666,
+      "name": "需求三问",
+      "action": "用途、人数、时限三问从不同方向进入",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/e4d388c7-5f30-584b-b865-c40c6d779d4a.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/afcd5d38-88e6-5c2f-ac6e-b6571d42ed19.jpg"
+    },
+    {
+      "key": "value",
+      "start": 44.766,
+      "end": 51.966,
+      "name": "价格背后的价值",
+      "action": "价格牌、材质剖面、售后盾牌和配送车依次展开",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/a03c78ae-9961-5912-85f6-c6dedfa90c1b.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/1e38770a-d4d4-5440-8b1e-2718ea326556.jpg"
+    },
+    {
+      "key": "next",
+      "start": 52.133,
+      "end": 59.4,
+      "name": "明确下一步",
+      "action": "谢谢气泡分出寄样与方案两条路径",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/f16183ab-95b9-5fc6-9632-2d2eceb04de7.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/be94edee-09f2-58bb-a1e0-e2e3519277b1.jpg"
+    },
+    {
+      "key": "sort",
+      "start": 61.8,
+      "end": 67.4,
+      "name": "四类问题分开",
+      "action": "响应、需求、差异、下一步四对象分开落位",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/fd174d31-1871-57b6-9e9f-a8351adf1f2a.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/0f34b372-a054-556d-89eb-fd3eba3adcff.jpg"
+    },
+    {
+      "key": "night",
+      "start": 67.4,
+      "end": 71.666,
+      "name": "夜间AI接待",
+      "action": "夜间AI接询问、回复并发送资料",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/79dd9bdb-7429-5d5c-8342-f36281efce1a.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/914a3f97-31ac-558d-b90a-fa2ea04bddd6.jpg"
+    },
+    {
+      "key": "handoff",
+      "start": 71.666,
+      "end": 77.9,
+      "name": "需求单交接人工",
+      "action": "三问写入需求交接单，纸页移交人工",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/43ef3293-70b3-52c9-82fe-4aab6522060d.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/0dcb87ed-327b-5f79-a44a-b54e1217c9a7.jpg"
+    },
+    {
+      "key": "expert",
+      "start": 77.966,
+      "end": 87.566,
+      "name": "店主解释材质",
+      "action": "店主展示木材样板，配合问题解释差异，标注AI生成情境示意",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/49a44a79-983b-51dd-813d-4282d60d5214.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/35def0e4-0374-5ec4-a6f9-2a6db1523c31.jpg"
+    },
+    {
+      "key": "rule",
+      "start": 87.566,
+      "end": 94.333,
+      "name": "一天未回触发提醒",
+      "action": "一天时钟触发铃声，提醒单送给销售",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/99091b3b-abe8-50d7-a9a5-3c9d180bcd1a.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/520f8580-1f38-5a44-9fa2-ec8f6f128e8a.jpg"
+    },
+    {
+      "key": "repair",
+      "start": 97.333,
+      "end": 104.466,
+      "name": "AI补效率人工判断",
+      "action": "响应、时间、资料三块补齐，人工判断独立呈现",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/fdb3798e-db05-540a-beaa-c5ce2469e273.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/299cec99-e4d6-5697-add0-c5a4d3a14910.jpg"
+    },
+    {
+      "key": "judgment",
+      "start": 104.466,
+      "end": 114,
+      "name": "选择背后的判断",
+      "action": "客户面对三种产品，选择线生长，表现判断需求",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/9ea4970d-fb7d-5d18-958f-80247be559fc.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/1fbc5002-e9f8-5bf1-8bee-bb8f1e0dc3bf.jpg"
+    },
+    {
+      "key": "bad",
+      "start": 116.7,
+      "end": 123.566,
+      "name": "价格表把人推去比价",
+      "action": "价格纸页飞越客户，线路连接另一家门店",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/64d1fd92-613f-5081-aed8-7b360dbcea9b.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/42dd2efa-a9fe-54e8-b908-c6df66682893.jpg"
+    },
+    {
+      "key": "pilot",
+      "start": 123.566,
+      "end": 129.566,
+      "name": "单品试点三问",
+      "action": "一个标准品进入试验，三问写入交接单",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/a86a6b03-22ba-58df-bf75-cd0e58e4c14c.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/0172cfde-9b89-5d06-a0e5-a2b556f2aa0a.jpg"
+    },
+    {
+      "key": "send",
+      "start": 129.7,
+      "end": 133.266,
+      "name": "资料立即送达",
+      "action": "产品资料从AI飞向客户，出现送达标记",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/b3a73a0a-a12f-5893-8a63-10731e3bb3db.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/05f0e41b-f61f-5823-b05a-8a3271493a3c.jpg"
+    },
+    {
+      "key": "remind",
+      "start": 133.266,
+      "end": 138.8,
+      "name": "带上下文的提醒",
+      "action": "一天未回后，含询价上下文的提醒进入销售端",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/2b890a18-19c4-59dc-ad07-47024eca7367.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/95050c7f-6407-501e-991b-9276f627c36f.jpg"
+    },
+    {
+      "key": "measure",
+      "start": 138.8,
+      "end": 145.866,
+      "name": "两周试点观察",
+      "action": "14格日历推进，响应时间与跟进率呈观察方向，不虚构改善数据",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/c7c00f35-b464-5473-bb8b-1044dc88cb1d.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/44b8c3f0-2d75-58e4-a6e6-42e781c73cde.jpg"
+    },
+    {
+      "key": "pricing",
+      "start": 145.866,
+      "end": 154.066,
+      "name": "成本计算与人工定价",
+      "action": "计算器与人分置，成本流向人，由人决定商业定价",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/eafb2415-9ac8-572c-ab0d-45dde87ab488.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/38154753-8acd-5788-992a-aea8c290cacc.jpg"
+    },
+    {
+      "key": "focus",
+      "start": 154.3,
+      "end": 163.1,
+      "name": "时间转向明确需求",
+      "action": "有限时间从泛泛询盘转向明确需求的沟通",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/6020b876-8b79-57e0-99e5-a84f22c3ce12.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/8c2ffc3e-4b9b-5c09-bcd8-a30522673f51.jpg"
+    },
+    {
+      "key": "cta",
+      "start": 163.1,
+      "end": 174.5,
+      "name": "三类断点互动收尾",
+      "action": "价格签、方案纸、样品盒按三个断点逐句飞入",
+      "previewUrl": "/library/entries/inquiry-handoff/1.0.0/media/69aa7f16-b2d1-533a-adc8-d0879c2f6965.mp4",
+      "posterUrl": "/library/entries/inquiry-handoff/1.0.0/media/03a4eee1-6ede-528f-9a3a-73871355c9d7.jpg"
+    }
+  ],
+  "rules": [
+    "先理解文案的对象、动作、因果和转折，再让物件演出事情的发生过程；关键动作对齐口播关键词。",
+    "使用多方向错峰飞入、透视展开、纸页接力、路径生长与轻推，动作服务于语义，重要对象落定后保留阅读时间。",
+    "暖白纸感底、墨绿结构、薄荷与木质金为辅助；珊瑚橙和钴蓝少量区分重点。色彩层次不代替真实信息。",
+    "此类9:16演示上方约2/3、人物下方约1/3；话题转折回真人，避免短空隙闪切，核查人物与字幕避让。",
+    "聊天还原与生成片持续标明情境示意；新闻、实测数据、品牌界面不可伪造。",
+    "新文案必须重新编排；保存模板不代表后续默认套用整片。可按语义复用单个动作机制。"
+  ],
+  "limitations": "可查看原版动画，也可按当前视频与SRT生成样式初稿；本机规则适配不等于完成全片语义精编，复杂动作、新闻和品牌仍需核对。",
+  "createdAt": "2026-11-10T17:58:25.589925+08:00",
+  "canApply": true,
+  "recoveryNote": "恢复自11月18日安装副本中保留的模板包；原片样例仅作风格参考，不自动复制旧内容。",
+  "application": {
+    "method": "local-style-adaptation",
+    "version": 1,
+    "scope": "按当前字幕与素材生成可编辑样式初稿，保留原片和字幕；原版源码样片另供对照，需要助手继续精编复杂语义与缺失素材"
+  }
+}

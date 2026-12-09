@@ -1,0 +1,154 @@
+{
+  "format": "overlay-ppt-reference-template",
+  "version": 1,
+  "kind": "reference",
+  "id": "mint-story-v1",
+  "name": "薄荷叙事参考模板",
+  "description": "",
+  "variants": 11,
+  "coverUrl": "/library/entries/mint-story/1.0.0/media/7c0e4dab-b829-5427-99af-b6d6725eb44b.jpg",
+  "previewUrl": "/library/entries/mint-story/1.0.0/media/3001aba1-7060-544f-86d1-6c3f8725e54e.mp4",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24
+  },
+  "palette": [
+    "#F7F2E6",
+    "#143B32",
+    "#18BA92",
+    "#DEEFDF",
+    "#F4D889"
+  ],
+  "scenes": [
+    {
+      "key": "mint-01",
+      "start": 0,
+      "end": 1.2916666666666667,
+      "name": "停",
+      "action": "原生可编辑页面 · hook；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/bb99a8f2-1add-5a9d-a113-ee7ea0a934d4.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/eedddacf-8b92-510d-b027-5dbba49b93f8.jpg"
+    },
+    {
+      "key": "mint-02",
+      "start": 1.2916666666666667,
+      "end": 2.6666666666666665,
+      "name": "熬夜",
+      "action": "原生可编辑页面 · problem；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/d34812ce-194f-5edb-8120-64b8331f39c1.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/09d05432-4dcb-5951-9221-772b036c5cfb.jpg"
+    },
+    {
+      "key": "mint-03",
+      "start": 2.6666666666666665,
+      "end": 3.9583333333333335,
+      "name": "自媒体朋友",
+      "action": "原生可编辑页面 · problem；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/01be1fb4-2f5f-5f45-b09a-655d966776f0.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/fad56417-f0e2-5394-b492-1bf715a93c02.jpg"
+    },
+    {
+      "key": "mint-04",
+      "start": 3.9583333333333335,
+      "end": 5.25,
+      "name": "录完口播",
+      "action": "原生可编辑页面 · timeline；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/0faf6c72-1363-5100-ba0f-4245ded946e3.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/da96b5b5-00fc-5c38-90a4-f1ee854f52fb.jpg"
+    },
+    {
+      "key": "mint-05",
+      "start": 5.25,
+      "end": 6.791666666666667,
+      "name": "一晚上",
+      "action": "原生可编辑页面 · cost；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/7f66fd72-8dd4-5151-af36-3ef73942f6f5.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/a4ffd5c7-186d-5be8-a0e5-1987b42c26c1.jpg"
+    },
+    {
+      "key": "mint-06",
+      "start": 6.791666666666667,
+      "end": 8.458333333333334,
+      "name": "给你个",
+      "action": "原生可编辑页面 · tool；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/1bc2c7d3-f95d-51cf-a40c-de9157c1168e.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/f4a7a8da-004e-50ec-aad7-7ef4e161b48c.jpg"
+    },
+    {
+      "key": "mint-07",
+      "start": 8.458333333333334,
+      "end": 10.458333333333334,
+      "name": "扔给 示例",
+      "action": "原生可编辑页面 · upload；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/d976b327-5da9-5a6d-9cf0-acad403be1c9.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/d467ebca-3efe-5228-a276-85e2cb46b69b.jpg"
+    },
+    {
+      "key": "mint-08",
+      "start": 10.458333333333334,
+      "end": 13.416666666666666,
+      "name": "一键搞定",
+      "action": "原生可编辑页面 · features；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/4b2b6106-7cda-5b50-9ae3-10362d233611.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/0410bf61-d399-5f5c-90df-26d8f0bdfd0e.jpg"
+    },
+    {
+      "key": "mint-09",
+      "start": 13.416666666666666,
+      "end": 16.083333333333332,
+      "name": "全部不用管",
+      "action": "原生可编辑页面 · checklist；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/ae754ed0-68c9-5874-bc55-b3e473b9ca5a.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/a65fbb01-0952-57ec-9372-8ee51a4e61db.jpg"
+    },
+    {
+      "key": "mint-10",
+      "start": 16.083333333333332,
+      "end": 17.75,
+      "name": "还在手动剪？",
+      "action": "原生可编辑页面 · progress；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/beb504b5-1896-53f8-9d02-8ae6b57d9965.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/22e9b528-cb85-5444-a8ca-8f31c52baac3.jpg"
+    },
+    {
+      "key": "mint-11",
+      "start": 17.75,
+      "end": 21.25,
+      "name": "示例",
+      "action": "原生可编辑页面 · outro；按口播逐项揭示，主标题、要点、时点、配色与媒体可替换",
+      "previewUrl": "/library/entries/mint-story/1.0.0/media/7601908c-65e6-5e0b-9e42-25ded7c47323.mp4",
+      "posterUrl": "/library/entries/mint-story/1.0.0/media/9979ea3f-0ba5-54b0-b278-edb9913c05fc.jpg"
+    }
+  ],
+  "rules": [
+    "页面按本次新文案语义重新选择，逐项出现时点绑定本次SRT，不复制原示例品牌、数字、台词和人物。",
+    "点击按此风格生成初稿会另存独立草稿，原视频、完整字幕、原声与素材库保留。",
+    "原生页面主标题、副标题、要点、出现秒数、数字、颜色、Logo及媒体槽可以编辑并保存恢复。",
+    "截图和录屏须对应文案，缺失时标记待补，不能把参考素材当真实新证据。",
+    "人物使用本条视频，并根据头肩位置重新取景；示例人物只用于本还原对照。",
+    "按语义自动编排是本机规则初稿，复杂新闻、品牌素材与操作过程仍需最终审看。"
+  ],
+  "limitations": "原样还原预览和可编辑模板均可用。一键适配根据当前文案选择页面，不保证未经审看便达到最终剪辑质量。",
+  "createdAt": "2026-11-26T07:33:51.254Z",
+  "canApply": true,
+  "application": {
+    "method": "native-reference-ppt",
+    "engine": "native-reference-ppt-v1",
+    "version": 1,
+    "family": "mint",
+    "scope": "当前视频/SRT→语义分组→原生页面→cue驱动动作→独立草稿"
+  },
+  "pageModes": [
+    "hook",
+    "problem",
+    "timeline",
+    "cost",
+    "tool",
+    "upload",
+    "features",
+    "checklist",
+    "progress",
+    "outro"
+  ]
+}
