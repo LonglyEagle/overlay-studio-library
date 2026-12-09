@@ -27,9 +27,8 @@ entries/<slug>/<version>/
 
 - **只发压缩预览，不发原片**：`role=presenter` 的示例人物视频一律不入库，`sampleVideo` 必须为 `null`。
 - 单个文件（媒体、封面、预览）上限 **64MB**。
-- 媒体与预览的哈希必须登记在 Easel 侧
-  `skills/builtin/overlay-studio/references/public-library-exceptions.json`（库内清单不能自我审批）。
-- 门禁只扫文本与哈希，**不看画面**：截图、产品界面、logo、人脸必须人工看过再入库。
+- 门禁只查结构、文本（私钥/邮箱/内网 IP）与大小，**不看画面**：截图、产品界面、logo、人脸
+  由维护者在 PR 里人工看过再合并（分支保护 + CODEOWNERS）。
 - 只放通用模板；个人/品牌模板留在本地，不进本仓。
 
 ## 维护命令
